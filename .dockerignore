@@ -1,0 +1,7 @@
+.git
+.venv
+venv
+runs
+**/__pycache__
+.pytest_cache
+docs/results/charts

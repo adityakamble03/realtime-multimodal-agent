@@ -1,0 +1,305 @@
+== config=full round=0 (0s)
+  [full r0] q_shape      TTFAB  525.7ms (ep 155.2) OK  spec=True warm=reused (view change 0.14) 'what shape do you see and what colour is it' -> 'I see a red circle.'
+  [full r0] q_read       TTFAB  471.8ms (ep 117.6) OK  spec=True warm=reused (view change 0.60) 'can you read the word on this card' -> 'Yes, the word on the card is "BANANA".'
+  [full r0] q_count      TTFAB  430.7ms (ep 94.1) OK  spec=True warm=reused (view change 0.24) 'how many squares are there' -> 'There are three squares.'
+  [full r0] q_count_ctx  TTFAB  382.8ms (ep 33.3) OK  spec=True warm=reused (view change 0.12) 'and what colour are they' -> 'There are three squares. They are blue.'
+  [full r0] q_left       TTFAB  417.2ms (ep 70.1) OK  spec=True warm=reused (view change 0.14) 'what is on the left side of the picture' -> 'On the left side of the picture, there is a green triangle.'
+  [full r0] q_number     TTFAB  355.7ms (ep 0.7) OK  spec=True warm=reused (view change 0.49) 'what number is written on the sign' -> '42'
+  [full r0] q_arrow      TTFAB  402.8ms (ep 53.5) OK  spec=True warm=reused (view change 0.43) 'which direction is the arrow pointing' -> 'The arrow is pointing to the right.'
+  [full r0] q_bg         TTFAB  452.3ms (ep 94.4) OK  spec=True warm=reused (view change 0.20) 'what color is the background' -> 'The background is purple.'
+  [full r0] q_face       TTFAB  413.8ms (ep 65.1) OK  spec=True warm=reused (view change 0.22) 'what kind of face is drawn here' -> 'The face drawn here is a happy face.'
+  [full r0] barge-in: onset->interrupt 94.2ms (detect 64.0ms, cancel 0.08ms) heard='The image shows a white coffee mug with'
+  [full r0] q_story_after_barge: TTFAB 476.7ms  'stop and just tell me what color it is' -> 'The mug is white.'
+  [full r0] q_object     TTFAB  469.9ms (ep 119.6) OK  spec=True warm=reused (view change 0.47) 'what object is in front of the camera' -> 'A white coffee mug is in front of the camera.'
+  [full r0] q_stop       TTFAB  437.5ms (ep 70.8) OK  spec=True warm=reused (view change 0.49) 'what does the sign say' -> 'The sign says "STOP".'
+  [full r0] q_switch     TTFAB  401.5ms (ep 36.8) OK  spec=True warm=reused (view change 0.21) "i'm changing the picture now so what color is the background" -> 'The background is purple.'
+== config=full round=1 (80s)
+  [full r1] q_shape      TTFAB  595.6ms (ep 209.1) OK  spec=True warm=reused (view change 0.07) 'what shape do you see and what colour is it' -> 'I see a red circle.'
+  [full r1] q_read       TTFAB  487.0ms (ep 106.2) OK  spec=True warm=reused (view change 0.49) 'can you read the word on this card' -> 'Yes, the word on the card is "BANANA".'
+  [full r1] q_count      TTFAB  423.7ms (ep 75.4) OK  spec=True warm=reused (view change 0.22) 'how many squares are there' -> 'There are three squares.'
+  [full r1] q_count_ctx  TTFAB  369.8ms (ep 19.2) OK  spec=True warm=reused (view change 0.26) 'and what colour are they' -> 'There are three squares. They are blue.'
+  [full r1] q_left       TTFAB  434.4ms (ep 85.7) OK  spec=True warm=reused (view change 0.08) 'what is on the left side of the picture' -> 'On the left side of the picture, there is a green triangle.'
+  [full r1] q_number     TTFAB  329.2ms (ep 0.8) OK  spec=True warm=reused (view change 0.45) 'what number is written on the sign' -> '42'
+  [full r1] q_arrow      TTFAB  412.9ms (ep 102.1) OK  spec=True warm=reused (view change 0.38) 'which direction is the arrow pointing' -> 'The arrow is pointing to the right.'
+  [full r1] q_bg         TTFAB  444.9ms (ep 85.7) OK  spec=True warm=reused (view change 0.31) 'what color is the background' -> 'The background is purple.'
+  [full r1] q_face       TTFAB  481.9ms (ep 113.4) OK  spec=True warm=reused (view change 0.29) 'what kind of face is drawn here' -> 'A happy face is drawn here.'
+  [full r1] barge-in: onset->interrupt 73.6ms (detect 64.0ms, cancel 0.07ms) heard='This picture shows a white'
+  [full r1] q_story_after_barge: TTFAB 473.9ms  'stop and just tell me what color it is' -> 'The background is brown. The cup is white. The top of the cup is dark brown. The cup has a handle.'
+  [full r1] q_object     TTFAB  434.4ms (ep 85.6) OK  spec=True warm=reused (view change 0.30) 'what object is in front of the camera' -> 'A white cup is in front of the camera.'
+  [full r1] q_stop       TTFAB  427.6ms (ep 60.4) OK  spec=True warm=reused (view change 0.53) 'what does the sign say' -> 'The sign says "STOP".'
+  [full r1] q_switch     TTFAB  371.3ms (ep 3.1) OK  spec=True warm=reused (view change 0.12) "i'm changing the picture now so what color is the background" -> 'The background is purple.'
+== config=full round=2 (164s)
+  [full r2] q_shape      TTFAB  543.6ms (ep 170.9) OK  spec=True warm=reused (view change 0.11) 'what shape do you see and what colour is it' -> 'I see a red circle.'
+  [full r2] q_read       TTFAB  481.8ms (ep 82.3) OK  spec=True warm=reused (view change 0.63) 'can you read the word on this card' -> 'Yes, the word on the card is "BANANA".'
+  [full r2] q_count      TTFAB  443.4ms (ep 83.3) OK  spec=True warm=reused (view change 0.25) 'how many squares are there' -> 'There are three squares.'
+  [full r2] q_count_ctx  TTFAB  378.2ms (ep 5.2) OK  spec=True warm=reused (view change 0.25) 'and what colour are they' -> 'There are three squares. They are blue.'
+  [full r2] q_left       TTFAB  408.2ms (ep 77.4) OK  spec=True warm=reused (view change 0.13) 'what is on the left side of the picture' -> 'On the left side of the picture, there is a green triangle.'
+  [full r2] q_number     TTFAB  337.4ms (ep 11.0) OK  spec=True warm=reused (view change 0.57) 'what number is written on the sign' -> '42'
+  [full r2] q_arrow      TTFAB  460.9ms (ep 117.2) OK  spec=True warm=reused (view change 0.59) 'which direction is the arrow pointing' -> 'The arrow is pointing to the right.'
+  [full r2] q_bg         TTFAB  458.4ms (ep 98.6) OK  spec=True warm=reused (view change 0.28) 'what color is the background' -> 'The background is purple.'
+  [full r2] q_face       TTFAB  446.8ms (ep 107.8) OK  spec=True warm=reused (view change 0.27) 'what kind of face is drawn' -> 'The face is a yellow smiley face.'
+  [full r2] barge-in: onset->interrupt 82.5ms (detect 64.0ms, cancel 0.07ms) heard='The image is a simple, flat illustration of'
+  [full r2] q_story_after_barge: TTFAB 582.0ms  'stop and just tell me what color it is' -> 'The cup is white. The background is brown.'
+  [full r2] q_object     TTFAB  483.2ms (ep 119.0) OK  spec=True warm=reused (view change 0.31) 'what object is in front of the camera' -> 'A white cup is in front of the camera.'
+  [full r2] q_stop       TTFAB  437.4ms (ep 53.8) OK  spec=True warm=reused (view change 0.53) 'what does the sign say' -> 'The sign says "STOP".'
+  [full r2] q_switch     TTFAB  385.0ms (ep 45.2) OK  spec=True warm=reused (view change 0.22) "i'm changing the picture now so what color is the background" -> 'The background is purple.'
+== config=no_spec round=0 (245s)
+  [no_spec r0] q_shape      TTFAB  713.7ms (ep 333.1) OK  spec=False warm=reused (view change 0.12) 'what shape do you see and what colour is it' -> 'I see a red circle.'
+  [no_spec r0] q_read       TTFAB  603.1ms (ep 233.0) OK  spec=False warm=reused (view change 0.87) 'can you read the word on this card' -> 'Yes, the word on the card is "BANANA".'
+  [no_spec r0] q_count      TTFAB  519.6ms (ep 174.1) OK  spec=False warm=reused (view change 0.28) 'how many squares are there' -> 'There are three squares.'
+  [no_spec r0] q_count_ctx  TTFAB  574.0ms (ep 227.9) OK  spec=False warm=reused (view change 0.21) 'and what colour are they' -> 'There are three squares. They are blue.'
+  [no_spec r0] q_left       TTFAB  541.1ms (ep 188.3) OK  spec=False warm=reused (view change 0.13) 'what is on the left side of the picture' -> 'On the left side of the picture, there is a green triangle.'
+  [no_spec r0] q_number     TTFAB  548.7ms (ep 217.9) OK  spec=False warm=reused (view change 0.54) 'what number is written on the sign' -> '42'
+  [no_spec r0] q_arrow      TTFAB  687.9ms (ep 315.1) OK  spec=False warm=reused (view change 0.36) 'which direction is the arrow pointing' -> 'The arrow is pointing to the right.'
+  [no_spec r0] q_bg         TTFAB  539.4ms (ep 171.0) OK  spec=False warm=reused (view change 0.22) 'what color is the background' -> 'The background is purple.'
+  [no_spec r0] q_face       TTFAB  557.4ms (ep 201.6) OK  spec=False warm=reused (view change 0.31) 'what kind of face is drawn here' -> 'A happy face is drawn here.'
+  [no_spec r0] barge-in: onset->interrupt 64.8ms (detect 64.0ms, cancel 0.1ms) heard='This picture shows a white'
+  [no_spec r0] q_story_after_barge: TTFAB 634.3ms  'stop and just tell me what color it is' -> 'The background is brown.'
+  [no_spec r0] q_object     TTFAB  551.9ms (ep 201.6) OK  spec=False warm=reused (view change 0.35) 'what object is in front of the camera' -> 'A white cup is in front of the camera.'
+  [no_spec r0] q_stop       TTFAB  568.7ms (ep 196.3) OK  spec=False warm=reused (view change 0.53) 'what does the sign say' -> 'The sign says "STOP".'
+  [no_spec r0] q_switch     TTFAB  537.5ms (ep 173.9) OK  spec=False warm=reused (view change 0.24) "i'm changing the picture now so what color is the background" -> 'The background is purple.'
+== config=no_warm round=0 (326s)
+  [no_warm r0] q_shape      TTFAB  490.4ms (ep 110.4) OK  spec=True warm=no warm-up 'what shape do you see and what colour is it' -> 'I see a red circle.'
+  [no_warm r0] q_read       TTFAB  892.8ms (ep 520.2) OK  spec=True warm=no warm-up 'can you read the word on this card' -> 'Yes, the word on the card is "BANANA".'
+  [no_warm r0] q_count      TTFAB  902.9ms (ep 566.4) OK  spec=True warm=no warm-up 'how many squares are there' -> 'There are three squares.'
+  [no_warm r0] q_count_ctx  TTFAB  902.8ms (ep 562.4) OK  spec=True warm=no warm-up 'and what colour are they' -> 'There are three squares. They are blue.'
+  [no_warm r0] q_left       TTFAB  930.0ms (ep 568.6) OK  spec=True warm=no warm-up 'what is on the left side of the picture' -> 'On the left side of the picture, there is a green triangle.'
+  [no_warm r0] q_number     TTFAB  338.6ms (ep 0.7) OK  spec=True warm=no warm-up 'what number is written on the sign' -> '42'
+  [no_warm r0] q_arrow      TTFAB  446.2ms (ep 95.9) OK  spec=True warm=no warm-up 'which direction is the arrow pointing' -> 'The arrow is pointing to the right.'
+  [no_warm r0] q_bg         TTFAB  854.6ms (ep 463.2) OK  spec=True warm=no warm-up 'what color is the background' -> 'The background is purple.'
+  [no_warm r0] q_face       TTFAB  915.8ms (ep 561.5) OK  spec=True warm=no warm-up 'what kind of face is drawn here' -> 'The face drawn here is a happy face.'
+  [no_warm r0] barge-in: onset->interrupt 88.3ms (detect 64.0ms, cancel 0.08ms) heard='This picture shows a'
+  [no_warm r0] q_story_after_barge: TTFAB 1057.0ms  'stop and just tell me what color it is' -> 'The background is brown. The cup is white. The top of the cup is dark brown. The cup has a handle.'
+  [no_warm r0] q_object     TTFAB 1144.0ms (ep 799.2) OK  spec=True warm=no warm-up 'what object is in front of the camera' -> 'A white cup is in front of the camera.'
+  [no_warm r0] q_stop       TTFAB 1061.0ms (ep 692.4) OK  spec=True warm=no warm-up 'what does the sign say' -> 'The sign says "STOP".'
+  [no_warm r0] q_switch     TTFAB 1066.6ms (ep 696.4) OK  spec=True warm=no warm-up "i'm changing the picture now so what color is the background" -> 'The background is purple.'
+== config=baseline round=0 (415s)
+  [baseline r0] q_shape      TTFAB 1047.0ms (ep 669.4) OK  spec=False warm=no warm-up 'what shape do you see and what colour is it' -> 'I see a red circle.'
+  [baseline r0] q_read       TTFAB 1077.6ms (ep 683.1) OK  spec=False warm=no warm-up 'can you read the word on this card' -> 'Yes, the word on the card is "BANANA".'
+  [baseline r0] q_count      TTFAB  923.2ms (ep 582.4) OK  spec=False warm=no warm-up 'how many squares are there' -> 'There are three squares.'
+  [baseline r0] q_count_ctx  TTFAB 1007.7ms (ep 664.8) OK  spec=False warm=no warm-up 'and what colour are they' -> 'There are three squares. They are blue.'
+  [baseline r0] q_left       TTFAB 1150.3ms (ep 789.3) OK  spec=False warm=no warm-up 'what is on the left side of the picture' -> 'On the left side of the picture, there is a green triangle.'
+  [baseline r0] q_number     TTFAB  965.8ms (ep 642.2) OK  spec=False warm=no warm-up 'what number is written on the sign' -> '42'
+  [baseline r0] q_arrow      TTFAB 1110.7ms (ep 745.3) OK  spec=False warm=no warm-up 'which direction is the arrow pointing' -> 'The arrow is pointing to the right.'
+  [baseline r0] q_bg         TTFAB 1030.5ms (ep 663.6) OK  spec=False warm=no warm-up 'what color is the background' -> 'The background is purple.'
+  [baseline r0] q_face       TTFAB 1050.6ms (ep 697.2) OK  spec=False warm=no warm-up 'what kind of face is drawn here' -> 'A happy face is drawn here.'
+  [baseline r0] barge-in: onset->interrupt 78.6ms (detect 64.0ms, cancel 0.06ms) heard='This picture shows a white'
+  [baseline r0] q_story_after_barge: TTFAB 1192.8ms  'stop and just tell me what color it is' -> 'The background is brown. The mug is white. The top of the mug is dark brown. The handle is white.'
+  [baseline r0] q_object     TTFAB 1195.7ms (ep 841.5) OK  spec=False warm=no warm-up 'what object is in front of the camera' -> 'A white mug is in front of the camera.'
+  [baseline r0] q_stop       TTFAB 1116.8ms (ep 766.8) OK  spec=False warm=no warm-up 'what does the sign say' -> 'The sign says "STOP".'
+  [baseline r0] q_switch     TTFAB 1208.9ms (ep 854.8) OK  spec=False warm=no warm-up "i'm changing the picture now so what color is the background" -> 'The background is purple.'
+{
+ "full": {
+  "turns": 39,
+  "timeouts": 0,
+  "ttfab_client_ms": {
+   "n": 39,
+   "mean": 440.3,
+   "p50": 437.4,
+   "p90": 494.7,
+   "p95": 547.4,
+   "min": 329.2,
+   "max": 595.6
+  },
+  "ttfab_endpoint_ms": {
+   "n": 39,
+   "mean": 82.5,
+   "p50": 85.6,
+   "p90": 126.7,
+   "p95": 173.3,
+   "min": 0.7,
+   "max": 209.1
+  },
+  "under_500ms": "35/39",
+  "llm_ttft_ms": {
+   "n": 39,
+   "mean": 48.0,
+   "p50": 42.2,
+   "p90": 68.7,
+   "p95": 91.4,
+   "min": 35.4,
+   "max": 101.9
+  },
+  "tts_first_ms": {
+   "n": 39,
+   "mean": 75.3,
+   "p50": 74.3,
+   "p90": 87.7,
+   "p95": 95.8,
+   "min": 49.2,
+   "max": 115.1
+  },
+  "accuracy": "39/39",
+  "asr_wer_mean": 0.027,
+  "speculative_hits": 39,
+  "warm_hits": 39
+ },
+ "no_spec": {
+  "turns": 13,
+  "timeouts": 0,
+  "ttfab_client_ms": {
+   "n": 13,
+   "mean": 582.9,
+   "p50": 557.4,
+   "p90": 677.2,
+   "p95": 698.2,
+   "min": 519.6,
+   "max": 713.7
+  },
+  "ttfab_endpoint_ms": {
+   "n": 13,
+   "mean": 224.3,
+   "p50": 201.6,
+   "p90": 308.5,
+   "p95": 322.3,
+   "min": 171.0,
+   "max": 333.1
+  },
+  "under_500ms": "0/13",
+  "llm_ttft_ms": {
+   "n": 13,
+   "mean": 63.2,
+   "p50": 39.6,
+   "p90": 118.0,
+   "p95": 127.9,
+   "min": 35.6,
+   "max": 139.9
+  },
+  "tts_first_ms": {
+   "n": 13,
+   "mean": 78.1,
+   "p50": 76.0,
+   "p90": 92.8,
+   "p95": 107.2,
+   "min": 48.0,
+   "max": 126.3
+  },
+  "accuracy": "12/13",
+  "asr_wer_mean": 0.023,
+  "speculative_hits": 0,
+  "warm_hits": 13
+ },
+ "no_warm": {
+  "turns": 13,
+  "timeouts": 0,
+  "ttfab_client_ms": {
+   "n": 13,
+   "mean": 846.4,
+   "p50": 902.9,
+   "p90": 1065.5,
+   "p95": 1097.6,
+   "min": 338.6,
+   "max": 1144.0
+  },
+  "ttfab_endpoint_ms": {
+   "n": 13,
+   "mean": 484.6,
+   "p50": 562.4,
+   "p90": 695.6,
+   "p95": 737.5,
+   "min": 0.7,
+   "max": 799.2
+  },
+  "under_500ms": "3/13",
+  "llm_ttft_ms": {
+   "n": 13,
+   "mean": 434.0,
+   "p50": 487.4,
+   "p90": 667.1,
+   "p95": 670.5,
+   "min": 35.5,
+   "max": 674.9
+  },
+  "tts_first_ms": {
+   "n": 13,
+   "mean": 83.7,
+   "p50": 83.6,
+   "p90": 96.4,
+   "p95": 108.9,
+   "min": 47.2,
+   "max": 127.0
+  },
+  "accuracy": "13/13",
+  "asr_wer_mean": 0.023,
+  "speculative_hits": 13,
+  "warm_hits": 0
+ },
+ "baseline": {
+  "turns": 13,
+  "timeouts": 0,
+  "ttfab_client_ms": {
+   "n": 13,
+   "mean": 1082.9,
+   "p50": 1077.6,
+   "p90": 1195.1,
+   "p95": 1201.0,
+   "min": 923.2,
+   "max": 1208.9
+  },
+  "ttfab_endpoint_ms": {
+   "n": 13,
+   "mean": 722.4,
+   "p50": 697.2,
+   "p90": 831.3,
+   "p95": 846.8,
+   "min": 582.4,
+   "max": 854.8
+  },
+  "under_500ms": "0/13",
+  "llm_ttft_ms": {
+   "n": 13,
+   "mean": 541.3,
+   "p50": 520.8,
+   "p90": 624.2,
+   "p95": 646.1,
+   "min": 430.2,
+   "max": 670.9
+  },
+  "tts_first_ms": {
+   "n": 13,
+   "mean": 101.7,
+   "p50": 104.9,
+   "p90": 117.8,
+   "p95": 120.3,
+   "min": 77.3,
+   "max": 122.9
+  },
+  "accuracy": "13/13",
+  "asr_wer_mean": 0.023,
+  "speculative_hits": 0,
+  "warm_hits": 0
+ },
+ "barge_in": {
+  "n": 6,
+  "client_onset_to_interrupt_ms": {
+   "n": 6,
+   "mean": 80.3,
+   "p50": 80.5,
+   "p90": 91.2,
+   "p95": 92.7,
+   "min": 64.8,
+   "max": 94.2
+  },
+  "detect_latency_ms": {
+   "n": 6,
+   "mean": 64.0,
+   "p50": 64.0,
+   "p90": 64.0,
+   "p95": 64.0,
+   "min": 64.0,
+   "max": 64.0
+  },
+  "cancel_ms": {
+   "n": 6,
+   "mean": 0.1,
+   "p50": 0.1,
+   "p90": 0.1,
+   "p95": 0.1,
+   "min": 0.1,
+   "max": 0.1
+  },
+  "gen_halt_ms": {
+   "n": 0
+  }
+ }
+}

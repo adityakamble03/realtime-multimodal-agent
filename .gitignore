@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+runs/
+*.part
+# models and generated benchmark media live in $RTMA_DATA_DIR (default ~/.rtma)
+models/

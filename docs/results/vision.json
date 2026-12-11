@@ -1,0 +1,225 @@
+{
+ "duration_s": 180.0,
+ "events": {
+  "scene": 16,
+  "object": 9,
+  "occlusion": 8,
+  "light": 5,
+  "blur": 10,
+  "dark": 3
+ },
+ "turns": 17,
+ "rows": [
+  {
+   "selector": "ours",
+   "keyframes": 29,
+   "recall": "23/24",
+   "recall_frac": 0.958,
+   "missed": [
+    "object"
+   ],
+   "latency_ms": {
+    "n": 23,
+    "mean": 764.9,
+    "p50": 797.2,
+    "p90": 913.6,
+    "p95": 927.0,
+    "min": 519.2,
+    "max": 946.0
+   },
+   "false_keyframes": 5,
+   "false_per_min": 1.67,
+   "false_by_cause": {
+    "blur": 2,
+    "light": 2,
+    "none (noise/jitter)": 1
+   },
+   "frames_processed": 1081,
+   "ms_per_frame": 2.21,
+   "transients_discarded": 11,
+   "rejected_quality": 16,
+   "tokens_per_turn": {
+    "n": 17,
+    "mean": 190.1,
+    "p50": 192.0,
+    "p90": 192.0,
+    "p95": 192.0,
+    "min": 176,
+    "max": 192
+   },
+   "images_per_turn": {
+    "n": 17,
+    "mean": 1.1,
+    "p50": 1.0,
+    "p90": 1.4,
+    "p95": 2.0,
+    "min": 1,
+    "max": 2
+   },
+   "turn_image_up_to_date": "17/17"
+  },
+  {
+   "selector": "ours_adaptive_fps",
+   "keyframes": 27,
+   "recall": "23/24",
+   "recall_frac": 0.958,
+   "missed": [
+    "object"
+   ],
+   "latency_ms": {
+    "n": 23,
+    "mean": 830.1,
+    "p50": 852.6,
+    "p90": 942.4,
+    "p95": 951.2,
+    "min": 579.2,
+    "max": 954.2
+   },
+   "false_keyframes": 3,
+   "false_per_min": 1.0,
+   "false_by_cause": {
+    "light": 2,
+    "none (noise/jitter)": 1
+   },
+   "frames_processed": 679,
+   "ms_per_frame": 2.08,
+   "transients_discarded": 7,
+   "rejected_quality": 16,
+   "tokens_per_turn": {
+    "n": 17,
+    "mean": 190.1,
+    "p50": 192.0,
+    "p90": 192.0,
+    "p95": 192.0,
+    "min": 176,
+    "max": 192
+   },
+   "images_per_turn": {
+    "n": 17,
+    "mean": 1.1,
+    "p50": 1.0,
+    "p90": 1.4,
+    "p95": 2.0,
+    "min": 1,
+    "max": 2
+   },
+   "turn_image_up_to_date": "17/17"
+  },
+  {
+   "selector": "ours_no_shift",
+   "keyframes": 75,
+   "recall": "24/24",
+   "recall_frac": 1.0,
+   "missed": [],
+   "latency_ms": {
+    "n": 24,
+    "mean": 774.0,
+    "p50": 804.5,
+    "p90": 924.7,
+    "p95": 943.3,
+    "min": 519.2,
+    "max": 954.2
+   },
+   "false_keyframes": 49,
+   "false_per_min": 16.33,
+   "false_by_cause": {
+    "occlusion": 10,
+    "none (noise/jitter)": 29,
+    "blur": 6,
+    "light": 3,
+    "dark": 1
+   },
+   "frames_processed": 1081,
+   "ms_per_frame": 1.79,
+   "transients_discarded": 10,
+   "rejected_quality": 16,
+   "tokens_per_turn": {
+    "n": 17,
+    "mean": 185.4,
+    "p50": 192.0,
+    "p90": 192.0,
+    "p95": 192.0,
+    "min": 176,
+    "max": 192
+   },
+   "images_per_turn": {
+    "n": 17,
+    "mean": 1.4,
+    "p50": 1.0,
+    "p90": 2.0,
+    "p95": 2.0,
+    "min": 1,
+    "max": 2
+   },
+   "turn_image_up_to_date": "17/17"
+  },
+  {
+   "selector": "naive_diff",
+   "keyframes": 56,
+   "recall": "15/24",
+   "recall_frac": 0.625,
+   "missed": [
+    "scene",
+    "object",
+    "scene",
+    "object",
+    "object",
+    "object",
+    "scene",
+    "scene",
+    "object"
+   ],
+   "latency_ms": {
+    "n": 15,
+    "mean": 116.0,
+    "p50": 94.7,
+    "p90": 222.5,
+    "p95": 271.1,
+    "min": 21.6,
+    "max": 287.5
+   },
+   "false_keyframes": 31,
+   "false_per_min": 10.33,
+   "false_by_cause": {
+    "blur": 6,
+    "occlusion": 19,
+    "dark": 5,
+    "light": 1
+   },
+   "frames_processed": 1080
+  },
+  {
+   "selector": "fixed_1fps",
+   "keyframes": 179,
+   "recall": "24/24",
+   "recall_frac": 1.0,
+   "missed": [],
+   "latency_ms": {
+    "n": 24,
+    "mean": 537.9,
+    "p50": 653.4,
+    "p90": 898.5,
+    "p95": 969.4,
+    "min": 20.6,
+    "max": 993.4
+   },
+   "false_keyframes": 146,
+   "false_per_min": 48.67,
+   "false_by_cause": {
+    "none (noise/jitter)": 106,
+    "blur": 17,
+    "occlusion": 12,
+    "dark": 5,
+    "light": 6
+   }
+  }
+ ],
+ "tokens_per_turn": {
+  "ours (<=2 keyframes, budget 192)": 190.1,
+  "latest frame at native 640x480": 300,
+  "8 frames @1 fps at native res (video-LLM style)": 2400,
+  "every frame of the utterance @6 fps (1.5 s)": 2700
+ },
+ "token_reduction_vs_8_frames": 0.921,
+ "uplink_frames_saved_by_adaptive_fps": 0.372
+}

@@ -1,0 +1,41 @@
+# GPU deployment.
+#   docker compose up --build                      # in-process VLM (default)
+#   RTMA_LLM_BACKEND=openai RTMA_DOWNLOAD_ARGS=--gguf \
+#     docker compose --profile llamacpp up --build  # VLM served by llama.cpp (CUDA)
+# Then open http://localhost:8765 (browsers allow webcam/mic on localhost).
+services:
+  agent:
+    build: .
+    image: rtma:latest
+    ports: ["8765:8765"]
+    volumes: ["rtma-data:/data"]
+    environment:
+      RTMA_LLM_BACKEND: ${RTMA_LLM_BACKEND:-hf}
+      RTMA_LLM_BASE_URL: ${RTMA_LLM_BASE_URL:-http://llamacpp:8080/v1}
+      RTMA_DOWNLOAD_ARGS: ${RTMA_DOWNLOAD_ARGS:-}
+      RTMA_SIM_MEDIA: ${RTMA_SIM_MEDIA:-1}   # scripted-simulation demo media (+0.4 GB Kokoro)
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+    restart: unless-stopped
+
+  # Optional: serve the VLM with llama.cpp instead (prompt cache = KV warm-up).
+  # The agent container downloads the GGUF into the shared volume on first
+  # start; this one restarts until it is there.
+  llamacpp:
+    profiles: ["llamacpp"]
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    restart: on-failure
+    volumes: ["rtma-data:/data:ro"]
+    command: >
+      -m /data/models/vlm/Qwen3-VL-2B-Instruct-Q8_0.gguf
+      --mmproj /data/models/vlm/mmproj-Qwen3-VL-2B-Instruct-Q8_0.gguf
+      --host 0.0.0.0 --port 8080 -ngl 99 -c 4096 -np 1 --cache-reuse 256 --jinja
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+
+volumes:
+  rtma-data:

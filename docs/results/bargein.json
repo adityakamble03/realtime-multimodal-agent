@@ -1,0 +1,330 @@
+{
+ "summary": {
+  "trials": 20,
+  "missed": 0,
+  "onset_to_interrupt_ms": {
+   "n": 20,
+   "mean": 79.2,
+   "p50": 77.3,
+   "p90": 95.6,
+   "p95": 96.2,
+   "min": 55.9,
+   "max": 105.7
+  },
+  "within_150ms": "20/20",
+  "detect_ms": {
+   "n": 20,
+   "mean": 64.0,
+   "p50": 64.0,
+   "p90": 64.0,
+   "p95": 64.0,
+   "min": 64.0,
+   "max": 64.0
+  },
+  "cancel_ms": {
+   "n": 20,
+   "mean": 0.2,
+   "p50": 0.1,
+   "p90": 0.4,
+   "p95": 0.5,
+   "min": 0.1,
+   "max": 0.9
+  },
+  "gen_halt_ms": {
+   "n": 2,
+   "mean": 12.1,
+   "p50": 12.1,
+   "p90": 12.8,
+   "p95": 12.9,
+   "min": 11.2,
+   "max": 13.0
+  },
+  "audio_after_interrupt_total": 0,
+  "reply_ttfab_ms": {
+   "n": 20,
+   "mean": 488.2,
+   "p50": 475.6,
+   "p90": 577.5,
+   "p95": 586.4,
+   "min": 374.7,
+   "max": 644.9
+  },
+  "negatives": 6,
+  "false_interrupts": 0,
+  "power": "AC"
+ },
+ "trials": [
+  {
+   "trial": 0,
+   "interruption": "q_interrupt",
+   "talk_before_ms": 2130,
+   "onset_to_interrupt_ms": 74.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.06,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a simple,",
+   "reply_ttfab_ms": 475.5
+  },
+  {
+   "trial": 1,
+   "interruption": "b_wait",
+   "talk_before_ms": 2135,
+   "onset_to_interrupt_ms": 85.1,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.07,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows a white mug with",
+   "reply_ttfab_ms": 475.8
+  },
+  {
+   "trial": 2,
+   "interruption": "b_no",
+   "talk_before_ms": 1579,
+   "onset_to_interrupt_ms": 55.9,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.07,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows a white",
+   "reply_ttfab_ms": 412.1
+  },
+  {
+   "trial": 3,
+   "interruption": "b_actually",
+   "talk_before_ms": 1143,
+   "onset_to_interrupt_ms": 76.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.08,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows a",
+   "reply_ttfab_ms": 374.7
+  },
+  {
+   "trial": 4,
+   "interruption": "b_enough",
+   "talk_before_ms": 702,
+   "onset_to_interrupt_ms": 78.2,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.45,
+   "gen_halt_ms": 11.16,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image",
+   "reply_ttfab_ms": 520.6
+  },
+  {
+   "trial": 5,
+   "interruption": "q_interrupt",
+   "talk_before_ms": 1328,
+   "onset_to_interrupt_ms": 79.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.34,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a",
+   "reply_ttfab_ms": 573.1
+  },
+  {
+   "trial": 6,
+   "interruption": "b_wait",
+   "talk_before_ms": 1376,
+   "onset_to_interrupt_ms": 95.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.1,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows a white",
+   "reply_ttfab_ms": 529.0
+  },
+  {
+   "trial": 7,
+   "interruption": "b_no",
+   "talk_before_ms": 686,
+   "onset_to_interrupt_ms": 85.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.89,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image",
+   "reply_ttfab_ms": 425.3
+  },
+  {
+   "trial": 8,
+   "interruption": "b_actually",
+   "talk_before_ms": 693,
+   "onset_to_interrupt_ms": 95.1,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.33,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image",
+   "reply_ttfab_ms": 446.1
+  },
+  {
+   "trial": 9,
+   "interruption": "b_enough",
+   "talk_before_ms": 2498,
+   "onset_to_interrupt_ms": 89.5,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.06,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a simple, flat graphic",
+   "reply_ttfab_ms": 455.4
+  },
+  {
+   "trial": 10,
+   "interruption": "q_interrupt",
+   "talk_before_ms": 1840,
+   "onset_to_interrupt_ms": 74.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.08,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows a white mug",
+   "reply_ttfab_ms": 644.9
+  },
+  {
+   "trial": 11,
+   "interruption": "b_wait",
+   "talk_before_ms": 1046,
+   "onset_to_interrupt_ms": 78.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.06,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows",
+   "reply_ttfab_ms": 481.4
+  },
+  {
+   "trial": 12,
+   "interruption": "b_no",
+   "talk_before_ms": 1426,
+   "onset_to_interrupt_ms": 105.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.11,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a",
+   "reply_ttfab_ms": 442.4
+  },
+  {
+   "trial": 13,
+   "interruption": "b_actually",
+   "talk_before_ms": 2451,
+   "onset_to_interrupt_ms": 95.6,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.08,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a white mug with",
+   "reply_ttfab_ms": 407.4
+  },
+  {
+   "trial": 14,
+   "interruption": "b_enough",
+   "talk_before_ms": 2306,
+   "onset_to_interrupt_ms": 67.1,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.07,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image shows a white mug with",
+   "reply_ttfab_ms": 583.3
+  },
+  {
+   "trial": 15,
+   "interruption": "q_interrupt",
+   "talk_before_ms": 2204,
+   "onset_to_interrupt_ms": 70.6,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.06,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a white mug",
+   "reply_ttfab_ms": 576.9
+  },
+  {
+   "trial": 16,
+   "interruption": "b_wait",
+   "talk_before_ms": 1346,
+   "onset_to_interrupt_ms": 74.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.06,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a",
+   "reply_ttfab_ms": 426.4
+  },
+  {
+   "trial": 17,
+   "interruption": "b_no",
+   "talk_before_ms": 1537,
+   "onset_to_interrupt_ms": 69.4,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.08,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a",
+   "reply_ttfab_ms": 535.9
+  },
+  {
+   "trial": 18,
+   "interruption": "b_actually",
+   "talk_before_ms": 1886,
+   "onset_to_interrupt_ms": 59.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.08,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image displays a white",
+   "reply_ttfab_ms": 417.8
+  },
+  {
+   "trial": 19,
+   "interruption": "b_enough",
+   "talk_before_ms": 716,
+   "onset_to_interrupt_ms": 75.5,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.31,
+   "gen_halt_ms": 12.99,
+   "audio_after_interrupt": 0,
+   "heard_text": "The image",
+   "reply_ttfab_ms": 559.7
+  }
+ ],
+ "negatives": [
+  {
+   "trial": 0,
+   "noise": "clicks",
+   "false_interrupt": false
+  },
+  {
+   "trial": 1,
+   "noise": "knock",
+   "false_interrupt": false
+  },
+  {
+   "trial": 2,
+   "noise": "clicks",
+   "false_interrupt": false
+  },
+  {
+   "trial": 3,
+   "noise": "knock",
+   "false_interrupt": false
+  },
+  {
+   "trial": 4,
+   "noise": "clicks",
+   "false_interrupt": false
+  },
+  {
+   "trial": 5,
+   "noise": "knock",
+   "false_interrupt": false
+  }
+ ]
+}

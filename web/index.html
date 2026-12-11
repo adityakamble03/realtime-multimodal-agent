@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Realtime Multimodal Voice Agent</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="dot"></span> Realtime Multimodal Voice Agent</div>
+    <span id="conn" class="pill off">offline</span>
+    <span id="agentState" class="pill">idle</span>
+    <div class="spacer"></div>
+    <label class="toggle" title="Prefill the VLM KV cache with the current image while the user is still speaking"><input type="checkbox" id="optWarm" checked /> KV warm-up</label>
+    <label class="toggle" title="Start the reply at a short pause; release its audio when the end of turn is confirmed"><input type="checkbox" id="optSpec" checked /> Speculative endpointing</label>
+    <select id="mode" title="Input source">
+      <option value="live">Webcam + mic</option>
+      <option value="sim">Scripted simulation</option>
+    </select>
+    <button id="startBtn" class="primary">Start</button>
+  </header>
+
+  <main>
+    <section class="panel vision">
+      <div class="stage">
+        <video id="cam" autoplay muted playsinline></video>
+        <canvas id="simCanvas" width="640" height="480" hidden></canvas>
+        <div class="stage-overlay">
+          <span id="fpsBadge" class="badge">— fps</span>
+          <span id="simBadge" class="badge" hidden>SIMULATION</span>
+        </div>
+        <div class="vad"><div id="vadFill"></div><span>mic VAD</span></div>
+      </div>
+      <h3>Keyframes sent to the visual buffer</h3>
+      <div id="kfStrip" class="kf-strip"><div class="empty">Waiting for video…</div></div>
+      <div id="visStats" class="kv"></div>
+    </section>
+
+    <section class="panel convo">
+      <h3>Conversation</h3>
+      <div id="chat" class="chat">
+        <div class="hint">
+          Press <b>Start</b>, allow camera and microphone, then just talk.<br />
+          Try: <i>“What am I holding?”</i>, <i>“Read this for me.”</i>, or interrupt the agent mid-sentence.
+          <br /><br />Headphones are recommended (or rely on browser echo cancellation).
+        </div>
+      </div>
+      <div id="partial" class="partial"></div>
+    </section>
+
+    <section class="panel metrics">
+      <div class="hero">
+        <div class="label">Time to first audio byte, last turn</div>
+        <div class="hero-row">
+          <div><div id="ttfabUser" class="value">—</div><div class="caption">after you stopped speaking</div></div>
+          <div><div id="ttfabEp" class="value small">—</div><div class="caption">after end-of-turn decision</div></div>
+        </div>
+      </div>
+      <h3>Last turn timeline <small>ms after you stopped speaking</small></h3>
+      <div id="waterfall" class="waterfall"><div class="empty">No turns yet</div></div>
+      <h3>TTFAB per turn <small>target 500 ms</small></h3>
+      <canvas id="spark" width="340" height="96"></canvas>
+      <div id="stats" class="kv"></div>
+      <h3>Barge-in</h3>
+      <div id="bargeStats" class="kv"><div class="empty">Talk over the agent to interrupt it</div></div>
+      <h3>Link</h3>
+      <div id="linkStats" class="kv"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

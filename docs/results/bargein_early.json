@@ -1,0 +1,166 @@
+{
+ "summary": {
+  "trials": 8,
+  "missed": 0,
+  "onset_to_interrupt_ms": {
+   "n": 8,
+   "mean": 78.0,
+   "p50": 77.8,
+   "p90": 95.9,
+   "p95": 99.7,
+   "min": 52.0,
+   "max": 103.5
+  },
+  "within_150ms": "8/8",
+  "detect_ms": {
+   "n": 8,
+   "mean": 64.0,
+   "p50": 64.0,
+   "p90": 64.0,
+   "p95": 64.0,
+   "min": 64.0,
+   "max": 64.0
+  },
+  "cancel_ms": {
+   "n": 8,
+   "mean": 0.8,
+   "p50": 0.4,
+   "p90": 1.4,
+   "p95": 2.4,
+   "min": 0.3,
+   "max": 3.4
+  },
+  "gen_halt_ms": {
+   "n": 5,
+   "mean": 11.2,
+   "p50": 10.7,
+   "p90": 12.7,
+   "p95": 13.0,
+   "min": 9.7,
+   "max": 13.2
+  },
+  "audio_after_interrupt_total": 0,
+  "reply_ttfab_ms": {
+   "n": 8,
+   "mean": 509.9,
+   "p50": 484.9,
+   "p90": 645.2,
+   "p95": 670.9,
+   "min": 367.6,
+   "max": 696.7
+  },
+  "negatives": 2,
+  "false_interrupts": 0,
+  "power": "AC"
+ },
+ "trials": [
+  {
+   "trial": 0,
+   "interruption": "q_interrupt",
+   "talk_before_ms": 351,
+   "onset_to_interrupt_ms": 71.5,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.36,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The",
+   "reply_ttfab_ms": 408.8
+  },
+  {
+   "trial": 1,
+   "interruption": "b_wait",
+   "talk_before_ms": 352,
+   "onset_to_interrupt_ms": 63.6,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.48,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "The",
+   "reply_ttfab_ms": 452.9
+  },
+  {
+   "trial": 2,
+   "interruption": "b_no",
+   "talk_before_ms": 279,
+   "onset_to_interrupt_ms": 92.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.57,
+   "gen_halt_ms": 9.67,
+   "audio_after_interrupt": 0,
+   "heard_text": "The",
+   "reply_ttfab_ms": 455.7
+  },
+  {
+   "trial": 3,
+   "interruption": "b_actually",
+   "talk_before_ms": 221,
+   "onset_to_interrupt_ms": 88.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 3.41,
+   "gen_halt_ms": 10.43,
+   "audio_after_interrupt": 0,
+   "heard_text": "The",
+   "reply_ttfab_ms": 367.6
+  },
+  {
+   "trial": 4,
+   "interruption": "b_enough",
+   "talk_before_ms": 163,
+   "onset_to_interrupt_ms": 52.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.3,
+   "gen_halt_ms": null,
+   "audio_after_interrupt": 0,
+   "heard_text": "",
+   "reply_ttfab_ms": 696.7
+  },
+  {
+   "trial": 5,
+   "interruption": "q_interrupt",
+   "talk_before_ms": 246,
+   "onset_to_interrupt_ms": 67.7,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.36,
+   "gen_halt_ms": 11.92,
+   "audio_after_interrupt": 0,
+   "heard_text": "",
+   "reply_ttfab_ms": 560.4
+  },
+  {
+   "trial": 6,
+   "interruption": "b_wait",
+   "talk_before_ms": 252,
+   "onset_to_interrupt_ms": 103.5,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.46,
+   "gen_halt_ms": 10.73,
+   "audio_after_interrupt": 0,
+   "heard_text": "The",
+   "reply_ttfab_ms": 514.1
+  },
+  {
+   "trial": 7,
+   "interruption": "b_no",
+   "talk_before_ms": 161,
+   "onset_to_interrupt_ms": 84.0,
+   "detect_ms": 64.0,
+   "cancel_ms": 0.29,
+   "gen_halt_ms": 13.22,
+   "audio_after_interrupt": 0,
+   "heard_text": "",
+   "reply_ttfab_ms": 623.1
+  }
+ ],
+ "negatives": [
+  {
+   "trial": 0,
+   "noise": "clicks",
+   "false_interrupt": false
+  },
+  {
+   "trial": 1,
+   "noise": "knock",
+   "false_interrupt": false
+  }
+ ]
+}
